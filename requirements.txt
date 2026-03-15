@@ -1,0 +1,8 @@
+requests==2.31.0
+pytest==8.0.0
+pytest-html==4.1.1
+pytest-xdist==3.5.0  # для параллельного запуска
+pytest-timeout==2.2.0
+Faker==22.0.0  # для генерации тестовых данных
+python-dateutil==2.8.2
+jsonschema==4.21.1  # для валидации JSON схем
