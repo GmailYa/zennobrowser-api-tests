@@ -4,38 +4,7 @@
     <option name="autoReloadType" value="SELECTIVE" />
   </component>
   <component name="ChangeListManager">
-    <list default="true" id="0ad24332-918a-412b-89ec-ada4c3c68b7e" name="Changes" comment="">
-      <change afterPath="$PROJECT_DIR$/.idea/inspectionProfiles/profiles_settings.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/modules.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/vcs.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/workspace.xml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/.idea/zennobrowser-api-tests.iml" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/config/settings.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/api_client.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/assertions.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/core/test_data.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/pytest.ini" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/requirements.txt" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/run_tests.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/test_simple.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_01_workspaces.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_02_profile_folders.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_03_profiles.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_04_profiles_bulk.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_05_profiles_cookies.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_06_proxies.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_07_proxy_folders.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_08_browser_instances.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_09_browser_instances_bulk.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_10_threads.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/tests/test_11_threads_bulk.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/__init__.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/helpers.py" afterDir="false" />
-      <change afterPath="$PROJECT_DIR$/utils/validators.py" afterDir="false" />
-    </list>
+    <list default="true" id="0ad24332-918a-412b-89ec-ada4c3c68b7e" name="Changes" comment="Create test API ZenoBrowser" />
     <option name="SHOW_DIALOG" value="false" />
     <option name="HIGHLIGHT_CONFLICTS" value="true" />
     <option name="HIGHLIGHT_NON_ACTIVE_CHANGELIST" value="false" />
@@ -67,7 +36,8 @@
     "RunOnceActivity.ShowReadmeOnStart": "true",
     "RunOnceActivity.git.unshallow": "true",
     "git-widget-placeholder": "master",
-    "last_opened_file_path": "E:/Repo/zennobrowser-api-tests/utils"
+    "last_opened_file_path": "E:/Repo/zennobrowser-api-tests/utils",
+    "settings.editor.selected.configurable": "org.jetbrains.plugins.github.ui.GithubSettingsConfigurable"
   }
 }]]></component>
   <component name="RecentsManager">
@@ -93,6 +63,30 @@
       <option name="presentableId" value="Default" />
       <updated>1773558523607</updated>
     </task>
+    <task id="LOCAL-00001" summary="Create test API ZenoBrowser">
+      <option name="closed" value="true" />
+      <created>1773564958706</created>
+      <option name="number" value="00001" />
+      <option name="presentableId" value="LOCAL-00001" />
+      <option name="project" value="LOCAL" />
+      <updated>1773564958706</updated>
+    </task>
+    <option name="localTasksCounter" value="2" />
     <servers />
+  </component>
+  <component name="Vcs.Log.Tabs.Properties">
+    <option name="TAB_STATES">
+      <map>
+        <entry key="MAIN">
+          <value>
+            <State />
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+  <component name="VcsManagerConfiguration">
+    <MESSAGE value="Create test API ZenoBrowser" />
+    <option name="LAST_COMMIT_MESSAGE" value="Create test API ZenoBrowser" />
   </component>
 </project>
